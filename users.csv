@@ -1,0 +1,52 @@
+username,email,password,role,nama_prodi
+Budi Santoso,budi.santoso@student.com,mahasiswa123,mahasiswa,Teknik Informatika
+Andi Pratama,andi.pratama@student.com,mahasiswa123,mahasiswa,Teknik Informatika
+Rina Sari,rina.sari@student.com,mahasiswa123,mahasiswa,Teknik Informatika
+Dian Permata,dian.permata@student.com,mahasiswa123,mahasiswa,Teknik Informatika
+Yoga Adhitama,yoga.adhitama@student.com,mahasiswa123,mahasiswa,Teknik Informatika
+Siti Aminah,siti.aminah@student.com,mahasiswa123,mahasiswa,Sistem Informasi
+Rizky Ananda,rizky.ananda@student.com,mahasiswa123,mahasiswa,Sistem Informasi
+Mega Utami,mega.utami@student.com,mahasiswa123,mahasiswa,Sistem Informasi
+Joko Susanto,joko.susanto@student.com,mahasiswa123,mahasiswa,Sistem Informasi
+Putri Wulandari,putri.wulandari@student.com,mahasiswa123,mahasiswa,Sains Data
+Kevin Sanjaya,kevin.sanjaya@student.com,mahasiswa123,mahasiswa,Sains Data
+Fajar Nugroho,fajar.nugroho@student.com,mahasiswa123,mahasiswa,Bisnis Digital
+Citra Lestari,citra.lestari@student.com,mahasiswa123,mahasiswa,Manajemen
+Bayu Aji,bayu.aji@student.com,mahasiswa123,mahasiswa,Manajemen
+Nadia Putri,nadia.putri@student.com,mahasiswa123,mahasiswa,Manajemen
+Agus Setiawan,agus.setiawan@student.com,mahasiswa123,mahasiswa,Akuntansi
+Lina Marlina,lina.marlina@student.com,mahasiswa123,mahasiswa,Ekonomi Pembangunan
+Doni Saputra,doni.saputra@student.com,mahasiswa123,mahasiswa,Kewirausahaan
+Eko Prasetyo,eko.prasetyo@student.com,mahasiswa123,mahasiswa,Teknik Sipil
+Taufik Hidayat,taufik.hidayat@student.com,mahasiswa123,mahasiswa,Teknik Sipil
+Fitri Handayani,fitri.handayani@student.com,mahasiswa123,mahasiswa,Teknik Mesin
+Galih Wicaksono,galih.wicaksono@student.com,mahasiswa123,mahasiswa,Teknik Industri
+Dewi Anggraini,dewi.anggraini@student.com,mahasiswa123,mahasiswa,Ilmu Komunikasi
+Hadi Wijaya,hadi.wijaya@student.com,mahasiswa123,mahasiswa,Hubungan Internasional
+Indra Gunawan,indra.gunawan@student.com,mahasiswa123,mahasiswa,Ilmu Komunikasi
+Dr. Indah Permata,indah.permata@dosen.com,dosen123,dosen,Sains Data
+Prof. Ahmad Fauzi,ahmad.fauzi@dosen.com,dosen123,dosen,Ilmu Hukum
+Dr. Rina Hartati,rina.hartati@dosen.com,dosen123,dosen,Akuntansi
+Dr. Bambang Susilo,bambang.susilo@dosen.com,dosen123,dosen,Teknik Informatika
+Prof. Dr. Surya Kencana,surya.kencana@dosen.com,dosen123,dosen,Teknik Mesin
+Dr. Mulyani,mulyani@dosen.com,dosen123,dosen,Manajemen
+Dr. Hermawan,hermawan@dosen.com,dosen123,dosen,Sistem Informasi
+Dr. Retno Wulan,retno.wulan@dosen.com,dosen123,dosen,Ilmu Komunikasi
+Slamet Riyadi,slamet.riyadi@staff.com,staff123,tendik,Manajemen
+Yuniarti,yuniarti@staff.com,staff123,tendik,Ilmu Admin Negara/Publik
+Joko Susilo,joko.susilo@staff.com,staff123,tendik,Teknik Informatika
+Endang Pujiastuti,endang.puji@staff.com,staff123,tendik,Teknik Sipil
+Asep Sunandar,asep.sunandar@staff.com,staff123,tendik,Sistem Informasi
+Wati Kurnia,wati.kurnia@staff.com,staff123,tendik,Akuntansi
+Dr. Budi Raharjo,budi.raharjo@dosen.com,dosen123,dosen,Sistem Informasi
+Prof. Dr. Eko Indrajit,eko.indrajit@dosen.com,dosen123,dosen,Sistem Informasi
+Dr. Rina Novita,rina.novita@dosen.com,dosen123,dosen,Sistem Informasi
+Dr. Arief Setyanto,arief.setyanto@dosen.com,dosen123,dosen,Sistem Informasi
+Dr. ZK Abdurahman,zk.abdurahman@dosen.com,dosen123,dosen,Sistem Informasi
+Prof. Dr. Silvia Rostianingsih,silvia.rostianingsih@dosen.com,dosen123,dosen,Sistem Informasi
+Dr. Dwi Sunaryono,dwi.sunaryono@dosen.com,dosen123,dosen,Sistem Informasi
+Dr. Onno W. Purbo,onno.purbo@dosen.com,dosen123,dosen,Sistem Informasi
+Dr. Fajar Eka,fajar.eka@dosen.com,dosen123,dosen,Sistem Informasi
+Dr. Retno Tri,retno.tri@dosen.com,dosen123,dosen,Sistem Informasi
+Dr. Aris Puji,aris.puji@dosen.com,dosen123,dosen,Sistem Informasi
+Prof. Dr. Yudi Setyo,yudi.setyo@dosen.com,dosen123,dosen,Sistem Informasi
